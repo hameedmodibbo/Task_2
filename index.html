@@ -1,101 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hamidu Modibbo</title>
-  </head>
-  <body>
-    <header>
-      <h1>Hamid Adamu</h1>
-      <p>
-        Aspiring Full stack developer | Web Design and Cyber Security Expert
-      </p>
-    </header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Card Grid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Product Showcase</h1>
+            <p>Explore our premium collection of featured products</p>
+        </header>
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#hire">Hire me</a>
-      <a href="#contact">Contact</a>
-    </nav>
+        <section class="products-grid">
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://placehold.co/300x200?text=Premium+Headphones" alt="Premium Headphones">
+                </div>
+                <div class="product-content">
+                    <h2 class="product-title">Premium Headphones</h2>
+                    <p class="product-description">High-quality wireless headphones with noise cancellation and 30-hour battery life</p>
+                    <div class="product-footer">
+                        <span class="price">$199.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        My name is Hamidu Modibbo. I am passionate about Web design, development
-        and cyber security. I aim to become a skilled fullstack developer and
-        work with leading compamies world wide then build my startup
-      </p>
-    </section>
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://placehold.co/300x200?text=Smart+Watch" alt="Smart Watch">
+                </div>
+                <div class="product-content">
+                    <h2 class="product-title">Smart Watch</h2>
+                    <p class="product-description">Advanced fitness tracking with heart rate monitor, GPS, and 5-day battery</p>
+                    <div class="product-footer">
+                        <span class="price">$299.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
 
-    <section id="services">
-      <h2>What I do</h2>
-      <ul>
-        <li>Web design</li>
-        <li>Web development</li>
-        <li>Backend Development(...In progress)</li>
-        <li>Bug bounty hacking</li>
-      </ul>
-    </section>
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://placehold.co/300x200?text=USB-C+Cable" alt="USB-C Cable">
+                </div>
+                <div class="product-content">
+                    <h2 class="product-title">USB-C Cable</h2>
+                    <p class="product-description">Durable fast-charging cable with reinforced connectors and 10-year warranty</p>
+                    <div class="product-footer">
+                        <span class="price">$19.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
 
-    <section id="hire">
-      <h2>Hire me</h2>
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://placehold.co/300x200?text=Portable+Speaker" alt="Portable Speaker">
+                </div>
+                <div class="product-content">
+                    <h2 class="product-title">Portable Speaker</h2>
+                    <p class="product-description">Waterproof Bluetooth speaker with 360° sound and 12-hour playtime</p>
+                    <div class="product-footer">
+                        <span class="price">$89.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
 
-      <form action="confirmation.html" method="post">
-        <label for="fullname">FullName:</label>
-        <input type="text" name="fullname" required /> <br />
-        <br />
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://placehold.co/300x200?text=Wireless+Charger" alt="Wireless Charger">
+                </div>
+                <div class="product-content">
+                    <h2 class="product-title">Wireless Charger</h2>
+                    <p class="product-description">Fast wireless charging pad compatible with all Qi-enabled devices</p>
+                    <div class="product-footer">
+                        <span class="price">$39.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
 
-        <label for="email">Email Address:</label>
-        <input type="email" name="email" required /> <br />
-        <br />
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="https://placehold.co/300x200?text=Phone+Stand" alt="Phone Stand">
+                </div>
+                <div class="product-content">
+                    <h2 class="product-title">Phone Stand</h2>
+                    <p class="product-description">Adjustable aluminum phone stand for desk or tabletop use</p>
+                    <div class="product-footer">
+                        <span class="price">$29.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </div>
 
-        <label for="phone">Phone Number:</label>
-        <input type="tel" name="phone" required /> <br />
-        <br />
-
-        <label for="company">Company/organization</label>
-        <input type="text" name="company" required /> <br />
-        <br />
-
-        <label for="project">Project Type</label>
-
-        <select name="project">
-          <option value="">--select--</option>
-          <option value="">Website design</option>
-          <option value="">Frontend Development</option>
-          <option value="">Backend Development</option>
-          <option value="">Cyber Security</option>
-        </select>
-
-        <br />
-        <br />
-
-
-        <label for="budget">Budget(USD):</label>
-        <input type="number" min="100" step="50" name="budget"> <br> <br>
-
-        <label for="startdate">Preferred Start Date:</label>
-        <input type="date" name="startdate"> <br> <br>
-
-        <label for="details">Additional Details:</label>
-
-        <textarea name="details" rows="4" cols="40" placeholder="Additional Details..."></textarea> <br> <br>
-
-        <input type="submit" value="Submit Request">
-
-      </form>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>email: hameedkomsiri6656@gmail.com</p>
-      <p>Phone: +2349060734245</p>
-    </section>
-
-    <footer>
-      <p>&copy; 2025 Hamidu modibbo. All rights reserved.</p>
+    <footer class="footer">
+        <p>&copy; 2026 Product Showcase. All rights reserved.</p>
+        <p>Task 2 - Responsive Design Demonstration</p>
     </footer>
-  </body>
+</body>
 </html>
